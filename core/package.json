@@ -42,6 +42,6 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.11",
     "tsup": "^9.0.0",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }
