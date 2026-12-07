@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.0.16",
   "private": "true",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "description": "Utilities for manipulating Vue 3 VNodes",
   "author": "Elone Hoo <hi@elonehoo.me>",
   "license": "MIT",
@@ -39,6 +39,6 @@
     "esno": "^4.8.0",
     "fast-glob": "^3.3.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   }
 }
